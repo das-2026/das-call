@@ -1,0 +1,18 @@
+{
+  "name": "Lingo Call — Translated Calls",
+  "short_name": "Lingo Call",
+  "description": "Voice & video calls where each person speaks their language and hears the other in theirs.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4ede1",
+  "theme_color": "#d8552f",
+  "lang": "en",
+  "categories": ["communication", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
